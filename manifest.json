@@ -1,17 +1,26 @@
 {
     "version": "1.0.0",
+    "author": "oparada1988",
     "thumbnail": "assets/thumbnail.png",
     "id": "com_oparada_TouchBarInfo",
     "name": "TouchPulse",
     "descriptions": {
-        "en_US": "Highly customizable, full-canvas modular information display for the Stream Deck + Touch Bar. Mix, match, and stack System Monitors (CPU, RAM, Disk, Network), Media Player with live audio visualizer, Live Weather, World Clock, Stacked Date & Time, and custom wallpapers across three independent sections."
+        "en_US": "Highly customizable, full-canvas modular information display for the Stream Deck + Touch Bar. Mix, match, and stack System Monitors (CPU, RAM, Disk, Network), Media Player with live audio visualizers (Stepped Bars / Wave Curves), Live Weather, World Clock (Digital & Analog), Stacked Date & Time, and custom wallpapers across three independent sections."
     },
     "short-descriptions": {
-        "en_US": "TouchPulse Widgets"
+        "en_US": "Modular Information & Media Display for Stream Deck + Touch Bar"
     },
-    "tags": "Touchbar, Information, System, Media, Weather, Clock, Hardware",
-    "minimum-version": "1.0.0",
+    "tags": [
+        "Touchbar",
+        "System",
+        "Media",
+        "Weather",
+        "Clock",
+        "Hardware",
+        "Utility"
+    ],
+    "minimum-app-version": "1.0.0",
     "app-version": "1.5.0-beta",
-    "description": "Highly customizable, full-canvas modular information display for the Stream Deck + Touch Bar. Mix, match, and stack System Monitors (CPU, RAM, Disk, Network), Media Player with live audio visualizer, Live Weather, World Clock, Stacked Date & Time, and custom wallpapers across three independent sections.",
-    "short-description": "TouchPulse Widgets"
+    "description": "Highly customizable, full-canvas modular information display for the Stream Deck + Touch Bar. Mix, match, and stack System Monitors (CPU, RAM, Disk, Network), Media Player with live audio visualizers (Stepped Bars / Wave Curves), Live Weather, World Clock (Digital & Analog), Stacked Date & Time, and custom wallpapers across three independent sections.",
+    "short-description": "Modular Information & Media Display for Stream Deck + Touch Bar"
 }
