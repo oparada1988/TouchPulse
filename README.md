@@ -1,3 +1,4 @@
+# TOUCHPULSE HAS BEEN MIGRATED TO ABLLISTA, https://github.com/oparada1988/TouchPulse-Ballista IF YOU WISH TO CONTINUE TO MAINTAIN THIS PLUGIN PLEASE DO SO BY FORKING IT BY DEC. 31, 2026
 # TouchPulse Plugin for StreamController
 
 <img src="assets/thumbnail.png" width="1000" height="360" alt="TouchPulse Store Banner" />
